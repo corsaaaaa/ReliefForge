@@ -1,0 +1,203 @@
+# Зависимости проверенной установки
+
+## Python
+
+- annotated-doc 0.0.7: MIT
+- annotated-types 0.8.0: MIT
+- anyio 4.16.0: MIT
+- certifi 2026.11.20: MPL-2.0
+- charset-normalizer 3.5.3: MIT
+- click 8.5.1: BSD-3-Clause
+- colorama 0.4.6: BSD License
+- einops 0.8.1: MIT
+- fast_simplification 0.2.0: MIT
+- fastapi 0.168.0: MIT
+- filelock 4.5.3: MIT
+- fsspec 2026.9.0: BSD-3-Clause
+- h11 0.16.0: MIT
+- httpcore 1.0.9: BSD-3-Clause
+- httpx 0.28.1: BSD-3-Clause
+- huggingface_hub 0.36.2: Apache
+- idna 3.22: BSD-3-Clause
+- ImageIO 2.38.2: BSD-2-Clause
+- iniconfig 2.3.1: MIT
+- Jinja2 3.1.6: BSD License
+- kornia 0.8.1: Apache-2.0
+- kornia_rs 0.2.0: Apache Software License
+- lazy-loader 0.6: BSD-3-Clause
+- manifold3d 4.0.0: Apache Software License
+- MarkupSafe 3.0.4: BSD-3-Clause
+- mpmath 1.3.0: BSD
+- msvc_runtime 14.51.36231: Proprietary
+- networkx 3.7: BSD-3-Clause
+- numpy 2.3.5: BSD-3-Clause (см. также лицензии компонентов в wheel)
+- opentelemetry-api 1.46.1: Apache-2.0
+- packaging 26.4: Apache-2.0 OR BSD-2-Clause
+- pillow 12.3.0: MIT-CMU
+- pillow_heif 1.8.1: BSD-3-Clause
+- pip 26.3.1: MIT
+- pluggy 1.7.0: MIT
+- psutil 7.2.2: BSD-3-Clause
+- pydantic 2.14.4: MIT
+- pydantic_core 2.50.5: MIT
+- Pygments 2.21.0: BSD-2-Clause
+- pymeshlab 2025.7.post1: GPL3
+- pytest 9.2.0: MIT
+- PyYAML 6.0.4: MIT
+- regex 2026.12.10: Apache-2.0 AND CNRI-Python
+- requests 2.34.2: Apache-2.0
+- safetensors 0.8.0: Apache Software License
+- scikit-image 0.26.0: BSD-3-Clause (см. также лицензии компонентов в wheel)
+- scipy 1.17.1: BSD-3-Clause (см. также лицензии компонентов в wheel)
+- setuptools 81.0.0: MIT
+- starlette 1.10.0: BSD-3-Clause
+- sympy 1.14.0: BSD
+- tifffile 2026.12.12: BSD-3-Clause
+- timm 1.0.15: Apache-2.0
+- tokenizers 0.21.4: Apache Software License
+- torch 2.11.0+cu128: BSD-3-Clause
+- torchvision 0.26.0+cu128: BSD
+- tqdm 4.70.1: MPL-2.0 AND MIT
+- transformers 4.53.3: Apache 2.0 License
+- trimesh 4.12.2: The MIT License (MIT)
+- typing-inspection 0.4.5: MIT
+- typing_extensions 4.16.0: PSF-2.0
+- urllib3 2.8.0: MIT
+- uvicorn 0.56.0: BSD-3-Clause
+
+## npm (включая инструменты сборки и опциональные пакеты)
+
+- @babel/runtime 7.29.19: MIT
+- @dimforge/rapier3d-compat 0.12.0: Apache-2.0
+- @esbuild/aix-ppc64 0.28.2: MIT
+- @esbuild/android-arm 0.28.2: MIT
+- @esbuild/android-arm64 0.28.2: MIT
+- @esbuild/android-x64 0.28.2: MIT
+- @esbuild/darwin-arm64 0.28.2: MIT
+- @esbuild/darwin-x64 0.28.2: MIT
+- @esbuild/freebsd-arm64 0.28.2: MIT
+- @esbuild/freebsd-x64 0.28.2: MIT
+- @esbuild/linux-arm 0.28.2: MIT
+- @esbuild/linux-arm64 0.28.2: MIT
+- @esbuild/linux-ia32 0.28.2: MIT
+- @esbuild/linux-loong64 0.28.2: MIT
+- @esbuild/linux-mips64el 0.28.2: MIT
+- @esbuild/linux-ppc64 0.28.2: MIT
+- @esbuild/linux-riscv64 0.28.2: MIT
+- @esbuild/linux-s390x 0.28.2: MIT
+- @esbuild/linux-x64 0.28.2: MIT
+- @esbuild/netbsd-arm64 0.28.2: MIT
+- @esbuild/netbsd-x64 0.28.2: MIT
+- @esbuild/openbsd-arm64 0.28.2: MIT
+- @esbuild/openbsd-x64 0.28.2: MIT
+- @esbuild/openharmony-arm64 0.28.2: MIT
+- @esbuild/sunos-x64 0.28.2: MIT
+- @esbuild/win32-arm64 0.28.2: MIT
+- @esbuild/win32-ia32 0.28.2: MIT
+- @esbuild/win32-x64 0.28.2: MIT
+- @mediapipe/tasks-vision 0.10.17: Apache-2.0
+- @monogrid/gainmap-js 3.7.5: MIT
+- @react-three/drei 10.7.9: MIT
+- @react-three/fiber 9.8.2: MIT
+- @rollup/rollup-android-arm-eabi 4.71.0: MIT
+- @rollup/rollup-android-arm64 4.71.0: MIT
+- @rollup/rollup-android-x64 4.71.0: MIT
+- @rollup/rollup-darwin-arm64 4.71.0: MIT
+- @rollup/rollup-darwin-x64 4.71.0: MIT
+- @rollup/rollup-freebsd-arm64 4.71.0: MIT
+- @rollup/rollup-freebsd-x64 4.71.0: MIT
+- @rollup/rollup-linux-arm-gnueabihf 4.71.0: MIT
+- @rollup/rollup-linux-arm-musleabihf 4.71.0: MIT
+- @rollup/rollup-linux-arm64-gnu 4.71.0: MIT
+- @rollup/rollup-linux-arm64-musl 4.71.0: MIT
+- @rollup/rollup-linux-loong64-gnu 4.71.0: MIT
+- @rollup/rollup-linux-loong64-musl 4.71.0: MIT
+- @rollup/rollup-linux-ppc64-gnu 4.71.0: MIT
+- @rollup/rollup-linux-ppc64-musl 4.71.0: MIT
+- @rollup/rollup-linux-riscv64-gnu 4.71.0: MIT
+- @rollup/rollup-linux-riscv64-musl 4.71.0: MIT
+- @rollup/rollup-linux-s390x-gnu 4.71.0: MIT
+- @rollup/rollup-linux-x64-gnu 4.71.0: MIT
+- @rollup/rollup-linux-x64-musl 4.71.0: MIT
+- @rollup/rollup-openbsd-x64 4.71.0: MIT
+- @rollup/rollup-openharmony-arm64 4.71.0: MIT
+- @rollup/rollup-win32-arm64-msvc 4.71.0: MIT
+- @rollup/rollup-win32-ia32-msvc 4.71.0: MIT
+- @rollup/rollup-win32-x64-gnu 4.71.0: MIT
+- @rollup/rollup-win32-x64-msvc 4.71.0: MIT
+- @tweenjs/tween.js 23.1.3: MIT
+- @types/draco3d 1.4.10: MIT
+- @types/estree 1.0.11: MIT
+- @types/offscreencanvas 2019.7.3: MIT
+- @types/react 19.3.3: MIT
+- @types/react-dom 19.3.0: MIT
+- @types/react-reconciler 0.28.9: MIT
+- @types/stats.js 0.17.4: MIT
+- @types/three 0.181.0: MIT
+- @types/webxr 0.5.24: MIT
+- @use-gesture/core 10.3.1: MIT
+- @use-gesture/react 10.3.1: MIT
+- @webgpu/types 0.1.74: BSD-3-Clause
+- base64-js 1.5.1: MIT
+- bidi-js 1.1.0: MIT
+- buffer 6.0.3: MIT
+- camera-controls 3.1.2: MIT
+- cross-env 7.0.3: MIT
+- cross-spawn 7.1.2: MIT
+- csstype 3.2.4: MIT
+- detect-gpu 5.0.70: MIT
+- draco3d 1.5.9: Apache-2.0
+- esbuild 0.28.2: MIT
+- fdir 6.5.0: MIT
+- fflate 0.8.4: MIT
+- fsevents 2.3.3: MIT
+- glsl-noise 0.0.0: MIT
+- hls.js 1.7.5: Apache-2.0
+- ieee754 1.2.1: BSD-3-Clause
+- immediate 3.0.6: MIT
+- is-promise 2.2.2: MIT
+- isexe 2.0.0: ISC
+- its-fine 2.1.1: MIT
+- lie 3.3.0: MIT
+- lucide-react 0.554.0: ISC
+- maath 0.10.8: MIT
+- meshline 3.3.1: MIT
+- meshoptimizer 0.22.0: MIT
+- nanoid 3.3.20: MIT
+- path-key 3.1.1: MIT
+- picocolors 1.1.1: ISC
+- picomatch 4.0.7: MIT
+- postcss 8.5.35: MIT
+- potpack 1.0.2: ISC
+- promise-worker-transferable 1.0.4: Apache-2.0
+- react 19.3.1: MIT
+- react-dom 19.3.1: MIT
+- react-use-measure 2.1.7: MIT
+- require-from-string 2.0.2: MIT
+- rollup 4.71.0: MIT
+- scheduler 0.28.0: MIT
+- shebang-command 2.0.0: MIT
+- shebang-regex 3.0.0: MIT
+- source-map-js 1.3.0: BSD-3-Clause
+- stats-gl 2.4.2: MIT
+- three 0.170.0: MIT
+- stats.js 0.17.0: MIT
+- suspend-react 0.1.3: MIT
+- three 0.181.2: MIT
+- three-mesh-bvh 0.8.3: MIT
+- three-stdlib 2.36.1: MIT
+- fflate 0.6.11: MIT
+- tinyglobby 0.2.17: MIT
+- troika-three-text 0.52.5: MIT
+- troika-three-utils 0.52.5: MIT
+- troika-worker-utils 0.52.0: MIT
+- tunnel-rat 0.1.2: MIT
+- zustand 4.5.7: MIT
+- typescript 5.9.3: Apache-2.0
+- use-sync-external-store 1.7.0: MIT
+- utility-types 3.11.0: MIT
+- vite 7.3.8: MIT
+- webgl-constants 1.1.1: MIT
+- webgl-sdf-generator 1.1.1: MIT
+- which 2.0.2: ISC
+- zustand 5.1.0: MIT
